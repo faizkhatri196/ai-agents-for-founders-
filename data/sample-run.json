@@ -1,0 +1,291 @@
+{
+  "run_id": "DEMO-SOLAR-2026",
+  "is_demo": true,
+  "provider": "demo",
+  "model": "cached-sample-run-v1",
+  "assumptions_input": [
+    "Small solar installation companies primarily need automated customer follow-ups."
+  ],
+  "clusters": [
+    {
+      "cluster_id": "CL-001",
+      "title": "Field Crew Coordination, Dispatch & Site-to-Crew Handoff Failures",
+      "category": "pain_point",
+      "summary": "Installers with 4 to 30+ employees report costly crew idle time, missing parts on trucks, buried WhatsApp change orders, and failed inspections caused by broken handoffs between sales, site survey, and field technicians.",
+      "epistemic_label": "AI INFERENCE",
+      "supporting_quotes": [
+        {
+          "evidence_id": "EV-001",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 1",
+          "speaker": "Marcus Vance (Operations Lead, SunPeak Solar, 14 employees)",
+          "quote": "Everyone assumes our bottleneck is sales follow-up, but we close plenty of leads. Where we lose $4,000 a week is sending a three-person crew to a roof only to realize the inverter revision wasn't synced from the site survey.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-003",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 3",
+          "speaker": "Devon Brooks (Project Manager, HelioCraft, 22 employees)",
+          "quote": "Customer follow-up is already handled by HubSpot templates. My real nightmare is coordinating our four install crews when city inspectors reschedule at 7 AM.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-006",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 6",
+          "speaker": "Hannah Kim (Operations Director, Apex Solar Co, 30 employees)",
+          "quote": "I wouldn't pay for another follow-up bot. If you can stop my crews from sitting idle waiting on missing racking parts or unclear roof diagrams, I'd sign a check tomorrow.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-010",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 10",
+          "speaker": "Samira Patel (Ops Coordinator, Verdant Roofs, 12 employees)",
+          "quote": "WhatsApp group chats are how we dispatch crews, and critical change orders get buried under memes and lunch orders.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-013",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 13",
+          "speaker": "Omar Farooq (Field Supervisor, SunCore, 16 employees)",
+          "quote": "When a crew finishes early at 1 PM, I have no live view of which nearby site has permits approved and materials staged so I can reroute them.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-017",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 17",
+          "speaker": "Derek Zhang (Procurement & Dispatch, Pacific Solar, 21 employees)",
+          "quote": "We lose about 6 crew-hours per week just driving back to the warehouse for parts that weren't checked off the bill of materials.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "contradicting_quotes": [],
+      "rejected_quotes_count": 0,
+      "severity_signal": 5,
+      "urgency_signal": 5,
+      "confidence": "high",
+      "limitations": "Synthetic sample of 17 unique interviews; willingness to pay is explicitly stated by only 1 respondent (EV-006) and inferred from cost-of-delay in EV-001 and EV-017."
+    },
+    {
+      "cluster_id": "CL-002",
+      "title": "Inspection Rework, Permitting & Post-Install Milestone Billing Delays",
+      "category": "workaround",
+      "summary": "Missing site photos, permitting diagram errors, and informal WhatsApp completion updates delay municipal sign-offs and second-draw customer invoicing by 10 to 21 days.",
+      "epistemic_label": "AI INFERENCE",
+      "supporting_quotes": [
+        {
+          "evidence_id": "EV-004",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 4",
+          "speaker": "Priya Nair (Co-Founder, Solis Homes, 11 employees)",
+          "quote": "We had three failed municipal inspections last month because technicians didn't upload the grounding photos before leaving the job site.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-009",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 9",
+          "speaker": "Greg Kowalski (General Manager, Midwest Solar Works, 18 employees)",
+          "quote": "Our milestone invoicing slips by 10 to 14 days because nobody marks 'inspection passed' in accounting after the field tech texts a blurry photo in WhatsApp.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-011",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 11",
+          "speaker": "Liam O'Connor (Owner, Coastline Solar, 7 employees)",
+          "quote": "Permitting packets get rejected by the county for silly missing single-line diagram stamps, delaying cash flow by three weeks.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-014",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 14",
+          "speaker": "Tessa Lindqvist (Finance & Ops, Nordic Sun, 10 employees)",
+          "quote": "Tracking second-draw milestone payments against completed install checklists takes our bookkeeper every Friday afternoon.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "contradicting_quotes": [],
+      "rejected_quotes_count": 0,
+      "severity_signal": 4,
+      "urgency_signal": 4,
+      "confidence": "medium",
+      "limitations": "Spans two adjacent workflows (municipal permitting vs. internal accounting handoff); no direct pricing sensitivity data."
+    },
+    {
+      "cluster_id": "CL-003",
+      "title": "Sales Quote Follow-Up vs. Post-Sale Installation Updates",
+      "category": "objection",
+      "summary": "Solo/micro shops (5-6 employees) want automated quote follow-ups, whereas larger operators reject sales drip bots and point to post-sale schedule communication as the real driver of bad reviews.",
+      "epistemic_label": "AI INFERENCE",
+      "supporting_quotes": [
+        {
+          "evidence_id": "EV-002",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 2",
+          "speaker": "Elena Rostova (Founder, BrightGrid Installers, 6 employees)",
+          "quote": "Honestly, automated customer follow-ups would help me a lot right now. I spend my evenings texting homeowners after quotes because I forget to follow up three days later.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-008",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 8",
+          "speaker": "Nadia Al-Mansoor (Founder, ClearSky Energy, 5 employees)",
+          "quote": "For a small shop like ours, leads go cold if we don't text them within 24 hours. An automated follow-up sequence would definitely save me 5 hours a week.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "contradicting_quotes": [
+        {
+          "evidence_id": "EV-003",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 3",
+          "speaker": "Devon Brooks (Project Manager, HelioCraft, 22 employees)",
+          "quote": "Customer follow-up is already handled by HubSpot templates. My real nightmare is coordinating our four install crews when city inspectors reschedule at 7 AM.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-006",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 6",
+          "speaker": "Hannah Kim (Operations Director, Apex Solar Co, 30 employees)",
+          "quote": "I wouldn't pay for another follow-up bot. If you can stop my crews from sitting idle waiting on missing racking parts or unclear roof diagrams, I'd sign a check tomorrow.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-012",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 12",
+          "speaker": "Rachel Greenwald (VP Operations, Beacon Solar, 25 employees)",
+          "quote": "We tried an automated SMS follow-up tool last year and turned it off because homeowners felt spammed. Personal calls close deals, not drip campaigns.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-016",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 16",
+          "speaker": "Chloe Bennett (Customer Success, TerraVolt, 19 employees)",
+          "quote": "Clients don't leave bad reviews because we didn't follow up on a quote. They leave bad reviews because nobody told them their installation date moved by four days.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "rejected_quotes_count": 0,
+      "severity_signal": 2,
+      "urgency_signal": 2,
+      "confidence": "high",
+      "limitations": "Demand for quote follow-up appears segmented strictly to <=6 employee shops without an existing CRM; larger shops actively reject it."
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption_id": "ASM-001",
+      "assumption": "Small solar installation companies primarily need automated customer follow-ups.",
+      "classification": "Contradicted",
+      "epistemic_label": "AI INFERENCE",
+      "supporting_quotes": [
+        {
+          "evidence_id": "EV-002",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 2",
+          "speaker": "Elena Rostova (Founder, BrightGrid Installers, 6 employees)",
+          "quote": "Honestly, automated customer follow-ups would help me a lot right now. I spend my evenings texting homeowners after quotes because I forget to follow up three days later.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-008",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 8",
+          "speaker": "Nadia Al-Mansoor (Founder, ClearSky Energy, 5 employees)",
+          "quote": "For a small shop like ours, leads go cold if we don't text them within 24 hours. An automated follow-up sequence would definitely save me 5 hours a week.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "contradicting_quotes": [
+        {
+          "evidence_id": "EV-001",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 1",
+          "speaker": "Marcus Vance (Operations Lead, SunPeak Solar, 14 employees)",
+          "quote": "Everyone assumes our bottleneck is sales follow-up, but we close plenty of leads. Where we lose $4,000 a week is sending a three-person crew to a roof only to realize the inverter revision wasn't synced from the site survey.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-006",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 6",
+          "speaker": "Hannah Kim (Operations Director, Apex Solar Co, 30 employees)",
+          "quote": "I wouldn't pay for another follow-up bot. If you can stop my crews from sitting idle waiting on missing racking parts or unclear roof diagrams, I'd sign a check tomorrow.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-012",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 12",
+          "speaker": "Rachel Greenwald (VP Operations, Beacon Solar, 25 employees)",
+          "quote": "We tried an automated SMS follow-up tool last year and turned it off because homeowners felt spammed. Personal calls close deals, not drip campaigns.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-015",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 15",
+          "speaker": "Benny Morales (Owner, DesertRay Solar, 4 employees)",
+          "quote": "I'm a one-man office with one install crew. Following up on 20 quotes a month is annoying, sure, but rescheduling a rained-out roof job without losing track of materials hurts way more.",
+          "epistemic_label": "VERIFIED QUOTE"
+        },
+        {
+          "evidence_id": "EV-016",
+          "source_id": "SRC-001",
+          "source_name": "synthetic-solar-interviews.json",
+          "source_location": "Record 16",
+          "speaker": "Chloe Bennett (Customer Success, TerraVolt, 19 employees)",
+          "quote": "Clients don't leave bad reviews because we didn't follow up on a quote. They leave bad reviews because nobody told them their installation date moved by four days.",
+          "epistemic_label": "VERIFIED QUOTE"
+        }
+      ],
+      "rejected_quotes_count": 0,
+      "missing_evidence": "Willingness-to-pay data from 4-6 person micro-installers, and exact software budget currently allocated to HubSpot/CRM vs. field dispatch tools.",
+      "confidence": "high",
+      "explanation": "While 2 micro-installers (5-6 employees) say automated quote follow-ups would save evening time, 5 respondents across 4 to 30 employees explicitly contradict this as a primary need—citing existing CRM templates, homeowner spam complaints, and far higher weekly losses from field crew coordination and rescheduling.",
+      "confirmation_bias_note": "Focusing on EV-002 and EV-008 risks mistaking an annoying founder admin task (evening texting) for a high-WTP primary market wedge, while ignoring explicit refusal-to-pay signals (EV-006).",
+      "devils_advocate": "Even a 4-employee shop (EV-015) states that rescheduling a rained-out roof job hurts way more than quote follow-ups, and a 25-employee operator (EV-012) already tried and disabled automated SMS follow-ups because homeowners felt spammed. Building a follow-up bot puts you in a crowded, low-WTP commodity category where buyers already use HubSpot (EV-003) or actively reject automation.",
+      "neutral_validation_question": "Walk me through the last two times an installation or quote slipped through the cracks—what broke down and what did that mistake actually cost your team?"
+    }
+  ],
+  "rejected_by_verifier": 0,
+  "ai_duration_ms": 2450,
+  "token_usage": {
+    "calls": 1,
+    "prompt_tokens": 1420,
+    "completion_tokens": 890,
+    "total_tokens": 2310
+  }
+}
